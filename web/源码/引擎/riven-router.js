@@ -238,7 +238,7 @@ var RIVEN_ROUTER = (function () {
         en: t });
   });
   PHYS.forEach(function (t) {
-    S({ k: t, n: ZN(t), u: '%', b: { m: 120, p: 120, s: 120, a: 90 }, en: t,
+    S({ k: t, n: ZN(t), u: '%', b: { m: 180, p: 180, s: 180, a: 180 }, en: t,
         phys: true });
   });
   S({ k: 'weak',   n: ZN('weak'),      u: '%', b: { p: 225, s: 225, a: 225 }, en: 'weak',   only: 'gun', spl: true });
@@ -315,7 +315,7 @@ var RIVEN_ROUTER = (function () {
   var SHOTGUN_B = {
     dmg: 164.7, cc: 90, cd: 90, ms: 119.7, sc: 90, sd: 90, statusDur: 99,
     cold: 90, toxin: 90, electric: 90, heat: 90,
-    impact: 119.97, slash: 119.97, puncture: 119.97,
+    impact: 180, slash: 180, puncture: 180,
     fac: 45, weak: 225, weakcc: 247.5,
     zoom: 41.994, recoil: -90, ammo: 90, punch: 2.7, mag: 50, rel: 50,
     frate: 90,
